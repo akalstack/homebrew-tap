@@ -1,9 +1,9 @@
 cask "ramu" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.1.0-rc.8"
-  sha256 arm:   "db1cf141c1538f062578983cf5fc72df030ac77cb0cc21aff534270680b65d98",
-         intel: "4e1b78fc2907d2f04e01523b867022d466f35ec1d6a43f68ae92d9f26a8098eb"
+  version "1.1.0"
+  sha256 arm:   "944648ade020acf3019cbc96aa0f98ab704f8241c8b6995dd6e2f6af061985b1",
+         intel: "7f045e7b4041dc56e3cf38c24c4f311a6ae76f4c8f1c5026246d73445fb5a022"
 
   url "https://github.com/akalstack/ramu/releases/download/v#{version}/darwin-#{arch}-Ramu-#{version}-#{arch}.dmg",
       verified: "github.com/akalstack/ramu/"
